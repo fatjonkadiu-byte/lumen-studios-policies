@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>WorkPay Privacy Policy</title>
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #17233c; background: #f6f8fc; margin: 0; line-height: 1.6; }
+    main { max-width: 800px; margin: 40px auto; padding: 32px; background: #fff; border-radius: 16px; box-sizing: border-box; }
+    h1, h2 { color: #2554d8; }
+    h1 { line-height: 1.2; }
+    h2 { margin-top: 32px; }
+    a { color: #2554d8; }
+    .notice { border-left: 4px solid #087d70; padding: 12px 16px; background: #eef7f5; }
+    code { background: #eef1f7; padding: 2px 5px; border-radius: 4px; }
+    @media (max-width: 600px) { main { margin: 0; padding: 24px 20px; border-radius: 0; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy for WorkPay</h1>
+  <p><strong>Effective date:</strong> 2 December 2026</p>
+  <p><strong>Developer:</strong> LUMEN STUDIOS</p>
+  <p><strong>Privacy and support:</strong> <a href="mailto:contact01.lumenstudios@gmail.com">contact01.lumenstudios@gmail.com</a></p>
+
+  <h2>Information stored locally</h2>
+  <p>WorkPay stores work shifts, job profiles, hourly rates, currency settings, pay-cycle settings, estimated earnings, recorded payments and net-estimate rules locally on the user's Android device. The app does not require an account for local tracking.</p>
+
+  <h2>Local processing and sharing</h2>
+  <p>Shift calculations and reports are processed on the device. WorkPay does not upload work shifts or salary records during normal app use. Reports and backups leave the app only when the user explicitly chooses export or sharing.</p>
+
+  <h2>Encrypted backups</h2>
+  <p>The app can create an encrypted backup and let the user select a destination through Android Storage Access Framework. The backup password is entered by the user and is used locally to protect the backup. Restoring a backup replaces or imports records only after the user confirms it. WorkPay cannot recover an encrypted backup if the password is forgotten.</p>
+  <p>Exported files remain in the destination selected by the user. Android or cloud providers selected by the user may copy or retain those files outside WorkPay.</p>
+
+  <h2>Google Play Billing</h2>
+  <p>WorkPay offers the one-time, non-consumable product <code>workpay_pro_lifetime</code>. Payment information is processed by Google Play Billing. WorkPay does not collect or store card details.</p>
+  <p>Production checkout remains disabled until all commercial release gates are approved. When enabled, a purchase may be verified through a WorkPay HTTPS billing verifier that communicates with Google Play Developer APIs.</p>
+
+  <h2>Server-side purchase verification</h2>
+  <p>When billing verification is enabled, the app sends a Google purchase token to the verifier. The verifier performs server-side purchase validation and may acknowledge an eligible purchase. The Android app does not store the raw purchase token; it stores only a SHA-256 purchase-token reference and entitlement expiry metadata.</p>
+  <p>The signed entitlement receipt contains the WorkPay package, product ID, issue time and expiry. The app rejects invalid signatures, wrong package or product claims, expired receipts and receipts issued too far into the future. Offline entitlement access is limited to seven days.</p>
+
+  <h2>Data collection, sharing and retention</h2>
+  <p>Normal local WorkPay use does not send work records to WorkPay's servers. A billing verifier may process purchase tokens and network/rate-limit metadata needed to validate purchases and prevent abuse. Google Play and the hosting or infrastructure provider may process information under their own policies.</p>
+  <p>WorkPay does not sell personal data. It does not use advertising or analytics SDKs in the reviewed v23 implementation.</p>
+
+  <h2>Retention and deletion</h2>
+  <p><strong>Local work records:</strong> shifts, profiles, preferences and payment records remain in private Android app storage until the user edits or deletes them or uninstalls the app.</p>
+  <p><strong>Encrypted exports:</strong> backup files remain for as long as the user or selected destination keeps them. WorkPay cannot delete files outside its app storage.</p>
+  <p><strong>Purchase verification:</strong> only a SHA-256 purchase-token reference and receipt expiry metadata are stored locally. The reviewed verifier does not maintain a purchased-entitlements database or user account. Offline entitlement access expires after seven days. Google Play may retain purchase and billing records according to Google's policies.</p>
+  <p><strong>Operational logs:</strong> any deployed billing verifier must use a short, explicitly configured operational log retention period. The period must be verified before production billing is enabled.</p>
+
+  <h2>Refunds, cancellations and revocation</h2>
+  <p>Pending, cancelled, refunded or revoked purchases do not activate or retain premium access. A receipt is rejected when purchase or refund state is not valid.</p>
+
+  <h2>Deletion and user choices</h2>
+  <p>Users can delete individual records in the app and uninstall the app to remove local app sandbox data. Android device backups and files already exported by the user may remain outside WorkPay. Privacy requests can be sent to <a href="mailto:contact01.lumenstudios@gmail.com">contact01.lumenstudios@gmail.com</a>.</p>
+
+  <h2>Security</h2>
+  <p>Local records are protected by Android app sandboxing. Encrypted backups are verified before restoration. The billing implementation uses HTTPS verification, Google purchase validation, acknowledgment, RS256 signed entitlement verification and fail-closed handling for invalid, pending or revoked purchases.</p>
+
+  <h2>Your rights</h2>
+  <p>Subject to applicable law, users may request access, correction or deletion of data held by LUMEN STUDIOS and ask how server-side purchase verification handled their data. Normal work records remain on-device, so LUMEN STUDIOS may not have access to them.</p>
+
+  <h2>Children</h2>
+  <p>WorkPay is not directed to children. It is intended for adults and working users who manage their own employment records.</p>
+
+  <h2>Policy changes</h2>
+  <p>The effective date will be updated when this policy changes. Material changes must be made before production billing or a new data practice is enabled.</p>
+</main>
+</body>
+</html>
